@@ -39,21 +39,6 @@ Aucun outil de build n’est nécessaire. Vous pouvez ouvrir le fichier index.ht
 
 Ouvrez le fichier index.html dans votre navigateur.
 
-
-## Structure du projet
-
-foras-khadra/
-├── index.html
-├── opportunities.html
-├── css/
-│   └── style.css
-├── js/
-│   ├── app.js
-│   ├── data.js
-│   └── ui.js
-├── assets/
-└── README.md
-
 ## Fonctionnalités principales
 
 - Recherche instantanée des opportunités
