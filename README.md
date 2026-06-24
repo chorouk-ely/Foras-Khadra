@@ -30,6 +30,7 @@ Nous avons pensé à créer ce projet pour rendre l’accès aux opportunités p
 ### Interface 
 ![Interface 1-1](assets/interface1.jpg)
 ![Interface 1-2](assets/interface2.jpg)
+![Interface 1-3 "Recherche"](assets/interface3.jpg)
 
 ## Comment lancer le projet
 
